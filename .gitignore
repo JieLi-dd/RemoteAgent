@@ -1,0 +1,18 @@
+# 服务器凭据（本地保留，不提交）
+.env
+.env.*
+!.env.example
+
+# 挂载点目录（SSHFS 挂载，内容来自远程服务器）
+/remote-project/
+/Test/
+/Test1/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器
+.DS_Store
+*.swp
